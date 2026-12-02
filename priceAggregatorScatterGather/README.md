@@ -1,5 +1,7 @@
 # Agregador de preços de passagens aéreas (Scatter-Gather)
 
+> Explicação da solução: [COMO-FUNCIONA.md](COMO-FUNCIONA.md)
+
 ## Objetivo
 
 Simular um buscador de passagens aéreas, como o Skyscanner ou o Google Voos. O buscador consulta várias companhias aéreas ao mesmo tempo e devolve a melhor oferta dentro de um prazo rígido.
@@ -19,6 +21,17 @@ Simular um buscador de passagens aéreas, como o Skyscanner ou o Google Voos. O 
 ## Critérios de aceite
 
 - O tempo total de resposta do agregador nunca passa de cerca de 1.550 ms, mesmo que uma das APIs leve 4 segundos para responder.
+
+## Como executar
+
+Na raiz do repositório:
+
+```bash
+mvn package
+java -cp priceAggregatorScatterGather/target/classes PriceAggregator
+```
+
+Cada execução sorteia novos tempos, falhas e preços, então o resultado muda a cada vez.
 
 ## Tópicos para pesquisar
 

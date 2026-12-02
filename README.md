@@ -12,4 +12,4 @@ Cada módulo tem dois documentos:
 - [x] **Health Checker de URLs: sequencial x multithread** ([enunciado](healthCheckerStatusUrls/README.md) · [como funciona](healthCheckerStatusUrls/COMO-FUNCIONA.md))
 - [x] **Transferências bancárias concorrentes** ([enunciado](bankTransferConcurrencyControl/README.md) · [como funciona](bankTransferConcurrencyControl/COMO-FUNCIONA.md))
 - [x] **Processador de CSV com produtor e consumidores** ([enunciado](processorCSVProducerConsumer/README.md) · [como funciona](processorCSVProducerConsumer/COMO-FUNCIONA.md))
-- [ ] **Agregador de preços de passagens aéreas (Scatter-Gather)** ([enunciado](priceAggregatorScatterGather/README.md))
+- [x] **Agregador de preços de passagens aéreas (Scatter-Gather)** ([enunciado](priceAggregatorScatterGather/README.md) · [como funciona](priceAggregatorScatterGather/COMO-FUNCIONA.md))
