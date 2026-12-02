@@ -6,7 +6,7 @@ Simular um buscador de passagens aéreas, como o Skyscanner ou o Google Voos. O 
 
 ## Requisitos
 
-1. Criar uma interface `CompanhiaAereaService` e 5 implementações fictícias, por exemplo: Gol, Latam, Azul, American e Delta.
+1. Criar uma interface `AirlineService` e 5 implementações fictícias, por exemplo: Gol, Latam, Azul, American e Delta.
 2. Cada serviço simula latência de rede com um `Thread.sleep` aleatório entre 200 ms e 4.000 ms.
 3. Cada serviço tem 20% de chance de lançar `RuntimeException("API fora do ar")`.
 4. Disparar a consulta nas 5 companhias ao mesmo tempo.
